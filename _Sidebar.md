@@ -3,7 +3,7 @@
 * [팀 소개](https://github.com/sokim1616/Memory_log-client/wiki#-%ED%8C%80%EC%9B%90-%EC%86%8C%EA%B0%9C-)
 * [Requirements](https://github.com/sokim1616/Memory_log-client/wiki#requirements)
 * [Tech Stacks](https://github.com/sokim1616/Memory_log-client/wiki#tech-stack)
-* [Team Rule](https://github.com/sokim1616/Memory_log-client/wiki/Home/_edit#team-rules)
+* [Team Rule](https://github.com/sokim1616/Memory.log-client/wiki#team-rules)
 
 ## References
 * [Reference Table](https://github.com/sokim1616/Memory_log-client/wiki/References)
